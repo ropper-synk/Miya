@@ -1,0 +1,10 @@
+SpeechRecognition
+pyttsx3
+pyautogui
+keyboard
+pywhatkit
+psutil
+customtkinter
+faster-whisper
+PyAudio
+ollama

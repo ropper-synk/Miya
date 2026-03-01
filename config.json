@@ -1,0 +1,22 @@
+{
+    "app_paths": {
+        "excel": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+        "word": "C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE",
+        "notepad": "notepad.exe",
+        "calculator": "calc.exe",
+        "cmd": "cmd.exe"
+    },
+    "hotkeys": {
+        "open_excel": "ctrl+alt+e",
+        "open_whatsapp": "ctrl+alt+w",
+        "open_browser": "ctrl+alt+b"
+    },
+    "settings": {
+        "voice_recognition_api": "google",
+        "tts_rate": 150,
+        "tts_volume": 1.0,
+        "ollama_enabled": true,
+        "ollama_model": "llama3.1",
+        "ollama_url": "http://localhost:11434"
+    }
+}
